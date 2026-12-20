@@ -1,0 +1,24 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s, background 0.15s;
+}
+
+.btn:hover { opacity: 0.85; }
+.btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* variants */
+.primary  { background: #818cf8; color: #0f172a; }
+.danger   { background: #ef4444; color: #fff; }
+.ghost    { background: transparent; color: #94a3b8; border: 1px solid #334155; }
+
+/* sizes */
+.sm { padding: 0.3rem 0.75rem; font-size: 0.8rem; }
+.md { padding: 0.5rem 1.1rem; }
+.lg { padding: 0.7rem 1.4rem; font-size: 1rem; }
